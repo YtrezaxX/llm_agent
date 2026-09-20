@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "question": "How much wood do you need to craft a Tool Cupboard?",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 2,
+        "question": "What resource is primarily obtained by hitting a tree with a rock?",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 3,
+        "question": "How much health does a standard player have when fully healed?",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 4,
+        "question": "What items are required to craft a Sleeping Bag?",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 5,
+        "question": "How much health does a Stone Wall have?",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 6,
+        "question": "How much scrap does it cost to research a Semi-Automatic Rifle at a Research Table?",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 7,
+        "question": "How many Satchel Charges are needed to destroy a Stone Wall?",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 8,
+        "question": "What components are required to craft an AK47 (Assault Rifle)?",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 9,
+        "question": "How much Low Grade Fuel does a Minicopter consume per minute of flight?",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 10,
+        "question": "How much sulfur do I need to destroy a Sheet Metal Door using Satchel Charges?",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 11,
+        "question": "Calculate the total sulfur cost to raid a base with 2 Sheet Metal Doors and 1 Garage Door using Explosive Ammo.",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 12,
+        "question": "What is the decay time of a High Quality Metal wall if the Tool Cupboard is empty?",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 13,
+        "question": "How much radiation protection is required to enter the top of the Launch Site building without taking damage?",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 14,
+        "question": "What is the exact crafting recipe for a C4 (Timed Explosive Charge) including raw materials?",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 15,
+        "question": "How many Rockets does it take to destroy a High External Stone Wall?",
+        "difficulty": "Hard"
+    },
+    {
+        "id": 16,
+        "question": "What is the exact amount of Diesel Fuel needed to run the Giant Excavator for 1 hour and what is the total output of Sulfur Ore?",
+        "difficulty": "Very Hard"
+    },
+    {
+        "id": 17,
+        "question": "Explain the step-by-step process to complete the Military Tunnels puzzle, including fuse locations and card colors.",
+        "difficulty": "Very Hard"
+    },
+    {
+        "id": 18,
+        "question": "How many High Velocity Rockets does it take to destroy a Bradley APC, and what is the sulfur cost difference compared to using C4?",
+        "difficulty": "Very Hard"
+    },
+    {
+        "id": 19,
+        "question": "What is the splash damage radius of a Rocket and what is the maximum number of walls it can damage if hit at a vertex?",
+        "difficulty": "Very Hard"
+    },
+    {
+        "id": 20,
+        "question": "Calculate the exact scrap cost to learn the entire Tier 2 Workbench tech tree.",
+        "difficulty": "Very Hard"
+    }
+]

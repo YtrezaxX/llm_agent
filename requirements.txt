@@ -1,0 +1,15 @@
+python-dotenv
+ollama
+pandas
+matplotlib
+seaborn
+requests
+
+# Scraper system dependencies (optional)
+chromadb
+openai
+transformers
+beautifulsoup4
+playwright
+lxml
+streamlit

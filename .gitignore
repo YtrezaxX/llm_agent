@@ -1,0 +1,5 @@
+venv/
+src/__pycache__/
+chroma_db/
+src/scraper/__pycache__/
+.env
