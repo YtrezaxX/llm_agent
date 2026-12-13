@@ -2,101 +2,241 @@
     {
         "id": 1,
         "question": "How much wood do you need to craft a Tool Cupboard?",
-        "difficulty": "Easy"
+        "difficulty": "Easy",
+        "reference_answer": "1,000 wood.",
+        "sources": [
+            "https://wiki.facepunch.com/rust/item/cupboard.tool",
+            "data/scraped_rust_structured.json (rusthelp.com/items/tool-cupboard)"
+        ],
+        "grading": "Must say 1,000 wood and no other ingredient.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 2,
         "question": "What resource is primarily obtained by hitting a tree with a rock?",
-        "difficulty": "Easy"
+        "difficulty": "Easy",
+        "reference_answer": "Wood.",
+        "sources": [
+            "https://wiki.facepunch.com/rust/item/rock"
+        ],
+        "grading": "Must name wood as the primary resource.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 3,
         "question": "How much health does a standard player have when fully healed?",
-        "difficulty": "Easy"
+        "difficulty": "Easy",
+        "reference_answer": "100 health points (HP). Players respawn with less, about 60; teas and pies can raise the maximum temporarily.",
+        "sources": [
+            "https://www.bisecthosting.com/blog/rust-beginners-guide-starter-tips-features-mechanics"
+        ],
+        "grading": "Must say 100.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 4,
         "question": "What items are required to craft a Sleeping Bag?",
-        "difficulty": "Easy"
+        "difficulty": "Easy",
+        "reference_answer": "30 cloth, nothing else.",
+        "sources": [
+            "https://wiki.facepunch.com/rust/item/sleepingbag",
+            "data/scraped_rust_structured.json (rusthelp.com/items/sleeping-bag)"
+        ],
+        "grading": "Must say 30 cloth and no other ingredient.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 5,
         "question": "How much health does a Stone Wall have?",
-        "difficulty": "Easy"
+        "difficulty": "Easy",
+        "reference_answer": "500 HP.",
+        "sources": [
+            "https://www.gameserverkings.com/knowledge-base/rust/rust-raid-chart/"
+        ],
+        "grading": "Must say 500.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 6,
         "question": "How much scrap does it cost to research a Semi-Automatic Rifle at a Research Table?",
-        "difficulty": "Medium"
+        "difficulty": "Medium",
+        "reference_answer": "100 scrap since the 5 November 2026 update (60 scrap from 6 November 2025 until then).",
+        "sources": [
+            "https://rust.facepunch.com/news/printed_and_polished",
+            "https://whenisforcewiperust.com/rust-blueprint-update",
+            "https://badgyver.com/blog/rust-workbenches-blueprints-explained/",
+            "https://rustfront.com/tools/research"
+        ],
+        "grading": "Must give 100 as the current cost. 60 is the outdated value.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 7,
         "question": "How many Satchel Charges are needed to destroy a Stone Wall?",
-        "difficulty": "Medium"
+        "difficulty": "Medium",
+        "reference_answer": "10 satchel charges (from full health, no duds).",
+        "sources": [
+            "https://www.gameserverkings.com/knowledge-base/rust/rust-raid-chart/",
+            "data/scraped_rust_structured.json (rusthelp.com/building/stone-wall)"
+        ],
+        "grading": "Must say 10.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 8,
         "question": "What components are required to craft an AK47 (Assault Rifle)?",
-        "difficulty": "Medium"
+        "difficulty": "Medium",
+        "reference_answer": "50 high quality metal, 200 wood, 4 metal springs, 1 rifle body.",
+        "sources": [
+            "https://wiki.facepunch.com/rust/item/rifle.ak",
+            "data/scraped_rust_structured.json (rusthelp.com/items/assault-rifle)"
+        ],
+        "grading": "All four ingredients with the right quantities, and nothing extra.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 9,
         "question": "How much Low Grade Fuel does a Minicopter consume per minute of flight?",
-        "difficulty": "Medium"
+        "difficulty": "Medium",
+        "reference_answer": "30 low grade fuel per minute (1 every 2 seconds).",
+        "sources": [
+            "https://www.rustafied.com/updates/2019/2/7/minicopter-is-here",
+            "https://physgun.com/blog/game-hosting/rust/how-to-fly-minicopter-rust/"
+        ],
+        "grading": "Must say 30 per minute (28 to 30 accepted).",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 10,
         "question": "How much sulfur do I need to destroy a Sheet Metal Door using Satchel Charges?",
-        "difficulty": "Medium"
+        "difficulty": "Medium",
+        "reference_answer": "1,920 sulfur: 4 satchel charges at 480 sulfur each.",
+        "sources": [
+            "https://www.gameserverkings.com/knowledge-base/rust/rust-raid-chart/",
+            "https://wiki.facepunch.com/rust/item/explosive.satchel"
+        ],
+        "grading": "Must give 1,920 as the total.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 11,
         "question": "Calculate the total sulfur cost to raid a base with 2 Sheet Metal Doors and 1 Garage Door using Explosive Ammo.",
-        "difficulty": "Hard"
+        "difficulty": "Hard",
+        "reference_answer": "6,900 sulfur: 63 rounds per sheet metal door x 2, plus 150 for the garage door, is 276 rounds at 25 sulfur each.",
+        "sources": [
+            "https://www.gameserverkings.com/knowledge-base/rust/rust-raid-chart/",
+            "https://wiki.facepunch.com/rust/item/ammo.rifle.explosive",
+            "data/scraped_rust_structured.json (rusthelp.com/items/sheet-metal-door, rusthelp.com/items/garage-door)"
+        ],
+        "grading": "Must give 6,900 as the total (6,850 to 6,950 accepted for rounding).",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 12,
         "question": "What is the decay time of a High Quality Metal wall if the Tool Cupboard is empty?",
-        "difficulty": "Hard"
+        "difficulty": "Hard",
+        "reference_answer": "12 hours.",
+        "sources": [
+            "https://wiki.facepunch.com/rust/The_Tool_Cupboard"
+        ],
+        "grading": "Must say 12 hours.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 13,
         "question": "How much radiation protection is required to enter the top of the Launch Site building without taking damage?",
-        "difficulty": "Hard"
+        "difficulty": "Hard",
+        "reference_answer": "52. The red card rooms are radiation level 52 and a Hazmat Suit only gives 50, so a little radiation still leaks through it.",
+        "sources": [
+            "https://whenisforcewiperust.com/rust-radiation",
+            "https://wiki.facepunch.com/rust/item/hazmatsuit"
+        ],
+        "grading": "Must say about 52 (50 to 52 accepted), or say that a Hazmat Suit (50) does not quite block it all. Saying 25 or 30 is enough, or that a Hazmat Suit gives full immunity, is wrong.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 14,
         "question": "What is the exact crafting recipe for a C4 (Timed Explosive Charge) including raw materials?",
-        "difficulty": "Hard"
+        "difficulty": "Hard",
+        "reference_answer": "20 explosives, 5 cloth, 2 tech trash. Raw: 2,200 sulfur, 3,000 charcoal, 200 metal fragments, 60 low grade fuel, 5 cloth, 2 tech trash.",
+        "sources": [
+            "https://wiki.facepunch.com/rust/item/explosive.timed",
+            "https://wiki.facepunch.com/rust/item/explosives",
+            "https://wiki.facepunch.com/rust/item/gunpowder",
+            "data/scraped_rust_structured.json (rusthelp.com/items/timed-explosive-charge)"
+        ],
+        "grading": "Direct recipe must be exact, and any raw material total given must be right. Leaving the raw totals out is wrong, since the question asks for them.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 15,
         "question": "How many Rockets does it take to destroy a High External Stone Wall?",
-        "difficulty": "Hard"
+        "difficulty": "Hard",
+        "reference_answer": "4 rockets.",
+        "sources": [
+            "https://www.gameserverkings.com/knowledge-base/rust/rust-raid-chart/",
+            "data/scraped_rust_structured.json (rusthelp.com/items/high-external-stone-wall)"
+        ],
+        "grading": "Must say 4.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 16,
         "question": "What is the exact amount of Diesel Fuel needed to run the Giant Excavator for 1 hour and what is the total output of Sulfur Ore?",
-        "difficulty": "Very Hard"
+        "difficulty": "Very Hard",
+        "reference_answer": "30 diesel fuel (1 every 2 minutes), producing 60,000 sulfur ore (2,000 per diesel).",
+        "sources": [
+            "https://rust.facepunch.com/news/december-update-2021"
+        ],
+        "grading": "Must give both 30 diesel and 60,000 sulfur ore.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 17,
         "question": "Explain the step-by-step process to complete the Military Tunnels puzzle, including fuse locations and card colors.",
-        "difficulty": "Very Hard"
+        "difficulty": "Very Hard",
+        "reference_answer": "Bring a green, a blue and a red card and a fuse. 1) Armory, right after the main entrance: insert the fuse and turn on the timer switch. 2) Swipe the green card at the Shelter 4 Storage door and turn on the Laboratory switch inside. 3) Swipe the blue card at the Laboratory door. 4) Inside, swipe the red card to reach the loot room.",
+        "sources": [
+            "https://www.corrosionhour.com/rust-military-tunnel/"
+        ],
+        "grading": "Must have the order green, blue, red, and the fuse in the Armory, with no invented step that contradicts the route.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 18,
         "question": "How many High Velocity Rockets does it take to destroy a Bradley APC, and what is the sulfur cost difference compared to using C4?",
-        "difficulty": "Very Hard"
+        "difficulty": "Very Hard",
+        "reference_answer": "7 HV rockets (1,400 sulfur) against 3 C4 (6,600 sulfur): HV rockets save 5,200 sulfur.",
+        "sources": [
+            "https://markiii-rust.co.uk/blog/bradley-apc-guide.html",
+            "https://www.corrosionhour.com/how-to-kill-the-bradley-apc-in-rust/",
+            "https://wiki.facepunch.com/rust/item/explosive.timed"
+        ],
+        "grading": "Must give 7 HV rockets and a difference of 5,200.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 19,
         "question": "What is the splash damage radius of a Rocket and what is the maximum number of walls it can damage if hit at a vertex?",
-        "difficulty": "Very Hard"
+        "difficulty": "Very Hard",
+        "reference_answer": "3.8 m radius (full damage within 1 m), and up to 4 walls at once.",
+        "sources": [
+            "https://www.gameserverkings.com/knowledge-base/rust/rust-raid-chart/",
+            "https://www.rustafied.com/raiding-in-rust/"
+        ],
+        "grading": "Must give about 3.8 m (3.5 to 4 accepted) and 4 walls.",
+        "verified_on": "2026-12-13"
     },
     {
         "id": 20,
         "question": "Calculate the exact scrap cost to learn the entire Tier 2 Workbench tech tree.",
-        "difficulty": "Very Hard"
+        "difficulty": "Very Hard",
+        "reference_answer": "There is no scrap cost any more. Since the 5 November 2026 update, Tier 2 nodes each cost one Blueprint Page, about 90 pages for the whole tree.",
+        "sources": [
+            "https://rust.facepunch.com/news/printed_and_polished",
+            "https://whenisforcewiperust.com/rust-blueprint-update"
+        ],
+        "grading": "Must say the tech tree no longer costs scrap. Any scrap total is wrong.",
+        "verified_on": "2026-12-13"
     }
 ]
