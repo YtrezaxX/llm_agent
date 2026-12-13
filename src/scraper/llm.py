@@ -8,8 +8,12 @@ from src.utils import write_to_csv
 
 dotenv.load_dotenv()
 
+# Thinking models spend thousands of tokens before answering. With Ollama's default
+# 4096-token window they run out of room and return an empty answer.
+NUM_CTX = int(os.getenv("OLLAMA_NUM_CTX", "32768"))
+
 def call_llm(messages, scenario_id="unknown", notes=""):
-    response: ChatResponse = chat(model=os.getenv("MODEL_OLLAMA"), messages=messages)
+    response: ChatResponse = chat(model=os.getenv("MODEL_OLLAMA"), messages=messages, options={"num_ctx": NUM_CTX})
 
     input_tokens = response.prompt_eval_count or 0
     output_tokens = response.eval_count or 0
